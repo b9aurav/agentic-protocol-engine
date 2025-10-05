@@ -70,12 +70,6 @@ Install APE globally using npm:
 npm install -g agentic-protocol-engine
 ```
 
-Or use npx for one-time setup:
-
-```bash
-npx create-ape-load my-load-test
-```
-
 ### Basic Usage
 
 1. **Create a new test project:**
@@ -145,9 +139,3 @@ Stop running load test and cleanup resources.
 ```bash
 ape-load stop 
 ```
-
-## Acknowledgments
-
-- **Cerebras Systems** - For providing high-speed LLM inference capabilities
-- **LlamaIndex** - For the agent framework foundation
-- **Docker** - For containerization and orchestration
